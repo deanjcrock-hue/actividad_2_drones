@@ -116,10 +116,4 @@ Las semillas de generación son `1700 + N` y las de cada réplica `17000 + 10*N 
 
 ## Referencias
 
-Material de la asignatura Diseño Avanzado de Algoritmos:
-
-- Tema 4, apartados 4.3 y 4.4: vuelta atrás, ramificación y poda.
-- Tema 5, apartados 5.5 y 5.7 y entrenamientos 1 y 4: geometría y dominancia de Pareto.
-- Tema 6, entrenamientos 3 a 5: TSP, heurísticas y aproximación.
-- Tema 7, entrenamientos 2 y 4: intersección de segmentos e inclusión de puntos.
-- Tema 8, apartados 8.4 y 8.5: búsqueda local y recocido simulado.
+Material de la asignatura Diseño Avanzado de Algoritmos de UNIPRO, especialmente del 4 al 8
