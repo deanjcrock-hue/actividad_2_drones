@@ -108,12 +108,21 @@ El benchmark registra el tiempo desde la lectura de la instancia hasta que termi
 | `normalization.json` | Límites de normalización y referencia del hipervolumen. |
 | `environment.json` | Entorno real en el que se han realizado las mediciones. |
 | `tests.txt` | Resultados de las pruebas originales. |
+| `tests_refactor.txt` | Resultados de las 23 pruebas tras la refactorización. |
 | Archivos `.png` | Gráficas de tiempo, hipervolumen, diversidad, Pareto y ruta. |
 
 El hipervolumen y la diversidad se calculan sobre los tres objetivos normalizados por instancia, utilizando una referencia común de (1.1, 1.1, 1.1) para el hipervolumen. Si un objetivo es constante, su valor normalizado es cero. La diversidad de un frente con una única solución es cero.
 
 Las semillas de generación son `1700 + N` y las de cada réplica `17000 + 10*N + r`, con `r` entre 0 y 4. Los resultados de calidad son reproducibles con las mismas semillas, pero los tiempos y la memoria pueden variar según el equipo y la versión de Python. El entorno de las mediciones originales se conserva en `results/environment.json`; las nuevas ejecuciones en Windows 11 registran su propio entorno.
 
+La versión refactorizada conserva los resultados experimentales originales en `results/`. Se han contrastado las 60 ejecuciones con las mismas semillas: los frentes, rutas, recargas y contadores de búsqueda coinciden exactamente con los de la versión anterior. Los tiempos y la memoria originales no se han sustituido por nuevas mediciones; para medir el código refactorizado se puede usar `python run.py --benchmark --out results_refactor`.
+
 ## Referencias
 
-Material de la asignatura Diseño Avanzado de Algoritmos de UNIPRO, especialmente del 4 al 8
+Material de la asignatura Diseño Avanzado de Algoritmos:
+
+- Tema 4, apartados 4.3 y 4.4: vuelta atrás, ramificación y poda.
+- Tema 5, apartados 5.5 y 5.7 y entrenamientos 1 y 4: geometría y dominancia de Pareto.
+- Tema 6, entrenamientos 3 a 5: TSP, heurísticas y aproximación.
+- Tema 7, entrenamientos 2 y 4: intersección de segmentos e inclusión de puntos.
+- Tema 8, apartados 8.4 y 8.5: búsqueda local y recocido simulado.
