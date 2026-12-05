@@ -1,0 +1,33 @@
+test_battery_oracle (test_algorithms.Tests.test_battery_oracle) ... ok
+test_exact_n10 (test_algorithms.Tests.test_exact_n10) ... ok
+test_geometry (test_algorithms.Tests.test_geometry) ... ok
+test_pareto_hv (test_algorithms.Tests.test_pareto_hv) ... ok
+test_reproducibility_and_budget (test_algorithms.Tests.test_reproducibility_and_budget) ... ok
+test_greedy_route (test_refactor.AlgorithmTests.test_greedy_route) ... ok
+test_lower_bound (test_refactor.AlgorithmTests.test_lower_bound) ... ok
+test_neighbor_preserves_permutation (test_refactor.AlgorithmTests.test_neighbor_preserves_permutation) ... ok
+test_neighbor_reproducibility (test_refactor.AlgorithmTests.test_neighbor_reproducibility) ... ok
+test_replicate_metrics_and_export (test_refactor.BenchmarkTests.test_replicate_metrics_and_export) ... 
+Oráculo N10: 3820 circuitos visibles, 2110 vectores factibles, 3 no dominados.
+N=10 BB rep=1 0.036s 160.3 KiB F=3
+N=10 GEO rep=1 0.005s 27.6 KiB F=2
+N=10 SA rep=1 0.084s 34.3 KiB F=3
+ok
+test_orientation (test_refactor.GeometryTests.test_orientation) ... ok
+test_parallel_segments (test_refactor.GeometryTests.test_parallel_segments) ... ok
+test_point_segment_distance (test_refactor.GeometryTests.test_point_segment_distance) ... ok
+test_polygon_boundary (test_refactor.GeometryTests.test_polygon_boundary) ... ok
+test_segment_endpoint (test_refactor.GeometryTests.test_segment_endpoint) ... ok
+test_battery_exact_capacity (test_refactor.GraphTests.test_battery_exact_capacity) ... ok
+test_duplicate_vertex (test_refactor.GraphTests.test_duplicate_vertex) ... ok
+test_edges_and_scale (test_refactor.GraphTests.test_edges_and_scale) ... ok
+test_invalid_capacity (test_refactor.GraphTests.test_invalid_capacity) ... ok
+test_vertex_in_no_fly_zone (test_refactor.GraphTests.test_vertex_in_no_fly_zone) ... ok
+test_duplicate_points (test_refactor.MetricTests.test_duplicate_points) ... ok
+test_empty_front (test_refactor.MetricTests.test_empty_front) ... ok
+test_normalization_constant_axis (test_refactor.MetricTests.test_normalization_constant_axis) ... ok
+
+----------------------------------------------------------------------
+Ran 23 tests in 1.777s
+
+OK

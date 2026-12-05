@@ -1,0 +1,12 @@
+test_battery_oracle (test_algorithms.Tests.test_battery_oracle) ... ok
+test_exact_n10 (test_algorithms.Tests.test_exact_n10) ... ok
+test_geometry (test_algorithms.Tests.test_geometry) ... ok
+test_pareto_hv (test_algorithms.Tests.test_pareto_hv) ... ok
+test_reproducibility_and_budget (test_algorithms.Tests.test_reproducibility_and_budget) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.343s
+
+OK
+
+Oráculo N10: 3820 circuitos visibles, 2110 vectores factibles, 3 no dominados.
